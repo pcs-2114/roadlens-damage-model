@@ -1,0 +1,12 @@
+{
+  "version": "rdd2022-us-yolo26n-v1",
+  "labels": [
+    "longitudinal_crack",
+    "transverse_crack",
+    "alligator_crack",
+    "pothole"
+  ],
+  "conf": 0.3,
+  "license": "AGPL-3.0 (Ultralytics YOLO26); trained on RDD2022",
+  "map50": 0.5331
+}
